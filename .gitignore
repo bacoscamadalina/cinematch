@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Datasets and local database
+data/
+*.db
+
+# Environment variables
+.env
+
+# VS Code settings
+.vscode/
